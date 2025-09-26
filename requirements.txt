@@ -1,0 +1,11 @@
+# /agente_analista_acoes/requirements.txt
+pandas
+yfinance
+requests
+beautifulsoup4
+TA-Lib
+newsapi-python
+nltk
+textblob
+matplotlib
+fpdf2
